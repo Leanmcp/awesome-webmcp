@@ -45,6 +45,7 @@ WebMCP lets websites expose `navigator.modelContext.registerTool()` (imperative)
 ## Tools & Inspector Extensions
 - **[Model Context Tool Inspector](https://chromewebstore.google.com/detail/model-context-tool-inspec/gbpdfapgefenggkahomfgkhfehlcenpd)** — Official Chrome Labs tool (inspect + execute live)
 - MCP-B Chrome/Edge/Firefox Extension — sidebar chat that discovers tools across tabs
+- **[Deputy](https://github.com/zraisan/deputy)** - Chrome extension that grafts WebMCP onto sites that never adopted it: tags a page's own forms with the declarative attributes so Chromium generates the schemas, builds tools from ARIA widgets where there is no form, and serves them to any MCP client from your logged-in Chrome
 
 ## Demos and Samples
 
