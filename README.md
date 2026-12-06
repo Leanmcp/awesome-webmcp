@@ -61,6 +61,7 @@ WebMCP lets websites expose `navigator.modelContext.registerTool()` (imperative)
 - [GoogleChromeLabs React Flight Search](https://googlechromelabs.github.io/webmcp-tools/demos/react-flightsearch/) — Official travel booking demo
 - [MCP-B Live Tool Examples](https://docs.mcp-b.ai/live-tool-examples)
 - [webmcp.dev Widget Demo](https://webmcp.dev)
+- [Try WebMCP by MergeSafe](https://mergesafe.dev/try-webmcp/) — Interactive hotel booking playground with six WebMCP tools, an integrated Inspector, native and polyfill support, and user confirmation for simulated reservations.
 
 ## Frameworks
 - **React**: `@mcp-b/react-webmcp` hooks
