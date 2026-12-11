@@ -104,6 +104,8 @@ WebMCP lets websites expose `navigator.modelContext.registerTool()` (imperative)
 - https://webmachinelearning.github.io/webmcp/
 - https://leanmcp.com/ 
 
+- [Health Vietnam](https://healthvietnam.com/en/tools/bmi) - Evidence-based multilingual medical library (8 languages) and 16 browser-private clinical calculators exposing declarative WebMCP `toolname` forms (`calc_bmi_tdee`, `open_search_page`, `subscribe_newsletter`) plus a public remote MCP server and OpenAPI 3.1 API ([AI & Agent docs](https://healthvietnam.com/en/ai-agent)).
+
 ## Contributing & Support
 - Fork & open PRs (especially more LeanMCP-style creative showcases!)
 - See our [Code of Conduct](CODE_OF_CONDUCT.md) for community guidelines
