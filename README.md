@@ -103,6 +103,7 @@ WebMCP lets websites expose `navigator.modelContext.registerTool()` (imperative)
 - https://mcp-b.ai/
 - https://webmachinelearning.github.io/webmcp/
 - https://leanmcp.com/ 
+- https://vidmoat.com/ (production site: a hosted AI video editor that registers seven WebMCP tools on load)
 
 ## Contributing & Support
 - Fork & open PRs (especially more LeanMCP-style creative showcases!)
